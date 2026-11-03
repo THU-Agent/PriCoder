@@ -8,6 +8,7 @@ This repo provide a full pipeline for **private-library-oriented code generation
 
 ## 🧭 Repository Map
 
+- `supplementary.pdf` — Supplementary materials
 - `api_extract/` — API-doc extraction and filtering
 - `data_generation/` — PriCoder training-data synthesis pipeline
 - `infer_and_eval/` — inference and evaluation
